@@ -1,0 +1,15 @@
+{
+  "name": "cofounder-stack",
+  "description": "Plugins by Cofounder Stack: Claude as a co-founder, from idea to first paying customer.",
+  "owner": {
+    "name": "Cofounder Stack",
+    "email": "hello@cofounderstack.com"
+  },
+  "plugins": [
+    {
+      "name": "cofounder-stack-starter",
+      "source": "./",
+      "description": "Six skills that take you from 'I want to build something' to a business idea that five real people have confirmed."
+    }
+  ]
+}

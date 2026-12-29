@@ -1,0 +1,24 @@
+{
+  "name": "cofounder-stack-starter",
+  "displayName": "AI Co-Founder Starter",
+  "version": "1.0.0",
+  "description": "Turns Claude into a co-founder for a new business. Six skills take you from 'I want to build something' to an idea that five real people have confirmed: a founder setup interview with a shared memory file, 15 scored business ideas that fit you, a customer interview script with practice mode, interview analysis, and a gatekeeper that says honestly whether you are ready for the next step.",
+  "author": {
+    "name": "Cofounder Stack",
+    "email": "hello@cofounderstack.com",
+    "url": "https://cofounderstack.com"
+  },
+  "homepage": "https://cofounderstack.com",
+  "repository": "https://github.com/cofounderstack/ai-cofounder-starter",
+  "license": "MIT",
+  "keywords": [
+    "startup",
+    "founder",
+    "business-ideas",
+    "idea-validation",
+    "customer-interviews",
+    "solopreneur",
+    "side-business",
+    "entrepreneurship"
+  ]
+}
