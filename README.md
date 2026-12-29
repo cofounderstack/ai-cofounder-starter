@@ -68,11 +68,7 @@ Lena is a made-up physiotherapist. She illustrates the method. She is not a real
 /plugin install cofounder-stack-starter@cofounder-stack
 ```
 
-**Other agents that read Agent Skills.**
-
-```
-npx skills add cofounderstack/ai-cofounder-starter
-```
+**Other agents that read Agent Skills.** Copy the folders inside `skills/` into your agent's skills folder.
 
 Then start a chat and say "Run the co-founder setup with me." In Claude on the web, do this inside a project so that `context.md` stays with your business.
 
