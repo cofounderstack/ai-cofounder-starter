@@ -80,7 +80,7 @@ Then start a chat and say "Run the co-founder setup with me." In Claude on the w
 
 ## What this plugin does and does not do
 
-It is six plain instruction files. It contains no code, runs no scripts and connects to no service. The skills ask about your work, skills and goals, read the interview notes you give them, and save a summary in `context.md` in your own folder or Claude project. We receive nothing. See the [Privacy](https://github.com/cofounderstack/ai-cofounder-starter/blob/main/PRIVACY.md) page.
+It is six plain instruction files. It contains no code, runs no scripts and connects to no service. The skills ask about your work, skills and goals, read the interview notes you give them, and save a summary in `context.md` in your own folder or Claude project. We do not receive any of it. See the [Privacy](https://github.com/cofounderstack/ai-cofounder-starter/blob/main/PRIVACY.md) page.
 
 It teaches a process. It is not legal, tax or financial advice, and it is not a promise of income.
 

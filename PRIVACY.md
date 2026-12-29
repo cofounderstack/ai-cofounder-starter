@@ -1,6 +1,6 @@
 # Privacy
 
-This plugin is six instruction files for Claude. It contains no code, runs no scripts, makes no network requests and has no analytics. We receive nothing from your use of it: not your answers, not your context.md, not the fact that you installed it.
+This plugin is six instruction files for Claude. It contains no code, runs no scripts, makes no network requests and has no analytics. We do not receive your answers, your notes or your context.md. If you install it from the directory inside Claude, Anthropic shows us usage figures such as the number of installs and how often each skill runs.
 
 What you tell Claude while using the skills is handled by Anthropic under the terms and privacy settings of your own Claude account.
 
